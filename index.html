@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Priyanshu Kumar — Portfolio & Resume</title>
+  <meta name="description" content="Priyanshu Kumar | B.Tech in Electrical & Electronics Engineering at NIT Andhra Pradesh. Projects, skills, courses and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    /* Simple avatar circle with initials */
+    .avatar {
+      width: 88px; height: 88px; border-radius: 9999px; display: grid; place-items: center; font-weight: 700;
+      background: radial-gradient(circle at 30% 20%, #dbeafe, #93c5fd 60%, #60a5fa 100%);
+      color: #0b1324; letter-spacing: 0.5px; box-shadow: 0 10px 18px rgba(99,102,241,0.18);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- ====== Navigation ====== -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="flex items-center gap-3">
+          <div class="avatar text-2xl">PK</div>
+          <div class="leading-tight">
+            <p class="font-semibold">Priyanshu Kumar</p>
+            <p class="text-xs text-slate-500">Portfolio & Resume</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex gap-6 text-sm">
+          <a href="#about" class="hover:text-blue-600">About</a>
+          <a href="#education" class="hover:text-blue-600">Education</a>
+          <a href="#skills" class="hover:text-blue-600">Skills</a>
+          <a href="#projects" class="hover:text-blue-600">Projects</a>
+          <a href="#courses" class="hover:text-blue-600">Courses</a>
+          <a href="#experience" class="hover:text-blue-600">Experience</a>
+          <a href="#contact" class="hover:text-blue-600">Contact</a>
+        </nav>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 text-sm border-slate-300">Menu</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#education" class="hover:text-blue-600">Education</a>
+        <a href="#skills" class="hover:text-blue-600">Skills</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#courses" class="hover:text-blue-600">Courses</a>
+        <a href="#experience" class="hover:text-blue-600">Experience</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section id="home" class="pt-10 sm:pt-16 pb-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Priyanshu Kumar</h1>
+          <p class="mt-3 text-lg text-slate-600">B.Tech in Electrical & Electronics Engineering, NIT Andhra Pradesh (2022–2026)</p>
+          <p class="mt-3 text-slate-600">Interested in embedded systems, analytics, and building practical solutions through engineering and data-driven approaches.</p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#projects" class="inline-flex items-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 text-sm font-medium">View Projects</a>
+            <a href="./PRIYANSHU_KUMAR_.pdf" class="inline-flex items-center rounded-xl border border-slate-300 hover:bg-slate-100 px-4 py-2 text-sm font-medium">Download Resume</a>
+          </div>
+        </div>
+        <div class="md:justify-self-end">
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <dl class="grid grid-cols-2 gap-4 text-sm">
+              <div>
+                <dt class="text-slate-500">Location</dt>
+                <dd class="font-medium">Muzaffarpur, Bihar 842001</dd>
+              </div>
+              <div>
+                <dt class="text-slate-500">Email</dt>
+                <dd class="font-medium"><a class="hover:underline" href="mailto:priyanshukumar70049@gmail.com">priyanshukumar70049@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt class="text-slate-500">Phone</dt>
+                <dd class="font-medium"><a class="hover:underline" href="tel:+917004913133">+91 70049 13133</a></dd>
+              </div>
+              <div>
+                <dt class="text-slate-500">Portfolio</dt>
+                <dd class="font-medium">pri-yanshu.github.io (add later)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== About ====== -->
+  <section id="about" class="py-10 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">About</h2>
+      <p class="mt-3 text-slate-700 max-w-3xl">I am a B.Tech student in Electrical and Electronics Engineering at the National Institute of Technology Andhra Pradesh. I enjoy working on practical engineering projects and improving my analytical toolkit (Excel, Python, DSA). I’m actively seeking opportunities to contribute to engineering and analytics roles.</p>
+    </div>
+  </section>
+
+  <!-- ====== Education ====== -->
+  <section id="education" class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Education</h2>
+      <div class="mt-4 grid gap-4">
+        <article class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-semibold">National Institute of Technology Andhra Pradesh (NIT Andhra Pradesh), Tadepalligudem</h3>
+            <span class="text-xs text-slate-500">2022 – 2026</span>
+          </div>
+          <p class="text-sm text-slate-600 mt-1">B.Tech in Electrical and Electronics Engineering</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Skills ====== -->
+  <section id="skills" class="py-10 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Skills</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="font-semibold text-slate-700">Technical</h3>
+          <ul class="mt-2 grid grid-cols-2 gap-2 text-sm">
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Financial Analysis</li>
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Microsoft Excel</li>
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Python Programming</li>
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Data Structures & Algorithms</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-slate-700">Soft</h3>
+          <ul class="mt-2 grid grid-cols-2 gap-2 text-sm">
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Communication</li>
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Attention to Detail</li>
+            <li class="px-3 py-2 rounded-lg bg-slate-100">Time Management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Projects ====== -->
+  <section id="projects" class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Projects</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <article class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-semibold">Heartbeat Sensor with GPS for Location Tracking</h3>
+          <p class="text-sm text-slate-600 mt-1">Mini project integrating a heartbeat sensor with GPS to monitor vitals along with real-time location data for safety/health applications.</p>
+        </article>
+        <article class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-semibold">Cognitive Technology Threat Warning System</h3>
+          <p class="text-sm text-slate-600 mt-1">Mini project for intrusion detection using sensing and alerting concepts for proactive security warnings.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Courses & Certificates ====== -->
+  <section id="courses" class="py-10 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Courses & Certificates</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-semibold">Courses</h3>
+          <ul class="mt-2 list-disc list-inside text-sm text-slate-700">
+            <li>Ethics in Engineering Practice (NPTEL) — Completed</li>
+            <li>Introduction to Internet of Things — Present</li>
+          </ul>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-semibold">Certificates</h3>
+          <ul class="mt-2 list-disc list-inside text-sm text-slate-700">
+            <li>Hands-on Programming & Microcontroller Interface in Empowering Societal Solutions — Sep 2023</li>
+            <li>GENESIS: Student project/startup idea Expo — NIT Andhra Pradesh</li>
+            <li>Certificate for completion of course 'Ethics in Engineering Practice'</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Experience ====== -->
+  <section id="experience" class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Experience</h2>
+      <div class="mt-4 grid gap-4">
+        <article class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h3 class="font-semibold">Internship — Ethics in Engineering Practice</h3>
+            <span class="text-xs text-slate-500">IIT Kharagpur</span>
+          </div>
+          <p class="text-sm text-slate-600 mt-1">Participated in an internship associated with the NPTEL course on Ethics in Engineering Practice, focusing on professional ethics and responsible engineering.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Hobbies / Interests ====== -->
+  <section class="py-10 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-xl font-bold">Interests</h2>
+      <p class="mt-3 text-slate-700">Management-related roles, leadership and coordination.</p>
+    </div>
+  </section>
+
+  <!-- ====== Contact ====== -->
+  <section id="contact" class="py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="text-xl font-bold">Contact</h2>
+      <p class="mt-3 text-slate-600">Feel free to reach out for collaboration, internships, or opportunities.</p>
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <a href="mailto:priyanshukumar70049@gmail.com" class="inline-flex items-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 text-sm font-medium">Email</a>
+        <a href="tel:+917004913133" class="inline-flex items-center rounded-xl border border-slate-300 hover:bg-slate-100 px-4 py-2 text-sm font-medium">Call</a>
+        <!-- Optional: add your LinkedIn/GitHub once available -->
+      </div>
+      <p class="mt-6 text-xs text-slate-500">© <span id="year"></span> Priyanshu Kumar. All rights reserved.</p>
+    </div>
+  </section>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
